@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Johnson's Auto Service | Independent Auto Repair in East Knoxville, TN</title>
+  <title>Johnson&#x27;s Auto Service | Independent Auto Repair in East Knoxville, TN</title>
   <meta name="description" content="Honest, independent auto repair in East Knoxville at 712 N Wooddale Rd. Brakes, engine diagnostics, routine maintenance, and general repair. 4.9★ on Google (57 Reviews).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,7 @@
             brand: {
               DEFAULT: '#b91c1c',
               dark: '#991b1b',
+              bright: '#ef4444',
               light: '#fef2f2',
               border: '#fecaca'
             }
@@ -30,82 +31,229 @@
       }
     };
   </script>
+  <style>
+    .hero-surface {
+      background-color: #0b1220;
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(185, 28, 28, 0.34) 0%, transparent 48%),
+        radial-gradient(circle at 86% 80%, rgba(148, 163, 184, 0.14) 0%, transparent 45%),
+        radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 26px 26px;
+    }
+  </style>
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased pb-20 md:pb-0">
 
   <!-- Private Concept Notice Bar -->
-  <div class="bg-slate-900 text-slate-100 text-xs sm:text-sm py-2.5 px-4 text-center border-b border-slate-800">
+  <div class="bg-slate-950 text-slate-300 text-xs sm:text-[13px] py-2.5 px-4 text-center border-b border-white/10">
     <div class="max-w-6xl mx-auto">
-      Private homepage concept built for <strong class="text-white">Johnson's Auto Service</strong> by
-      <a href="https://865dev.com" target="_blank" rel="noopener" class="underline decoration-red-400/70 hover:text-red-300 font-semibold">865Dev</a>
+      Private homepage concept built for <strong class="text-white">Johnson&#x27;s Auto Service</strong> by
+      <a href="https://865dev.com" target="_blank" rel="noopener" class="font-semibold text-white underline decoration-brand-bright underline-offset-2 hover:text-brand-bright">865Dev</a>
       (Knoxville, TN) &mdash; Call
-      <a href="tel:+18652450363" class="font-semibold text-red-300 hover:underline whitespace-nowrap">(865) 245-0363</a>
+      <a href="tel:+18652450363" class="font-semibold text-brand-bright hover:underline whitespace-nowrap">(865) 245-0363</a>
       or visit
-      <a href="https://865dev.com" target="_blank" rel="noopener" class="font-semibold text-red-300 hover:underline">865dev.com</a>
+      <a href="https://865dev.com" target="_blank" rel="noopener" class="font-semibold text-brand-bright hover:underline">865dev.com</a>
     </div>
   </div>
 
   <!-- Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3 min-w-0">
-        <span class="w-10 h-10 rounded-lg bg-brand text-white flex items-center justify-center shrink-0 shadow-sm">
+        <span class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center shrink-0 shadow-sm">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
         </span>
         <div class="min-w-0">
-          <div class="font-display font-extrabold text-base sm:text-lg leading-tight text-slate-900 truncate">Johnson's Auto Service</div>
-          <div class="text-xs font-medium text-slate-500 truncate">712 N Wooddale Rd &bull; East Knoxville</div>
+          <div class="font-display font-extrabold text-base sm:text-lg leading-tight text-slate-900 truncate">Johnson&#x27;s Auto Service</div>
+          <div class="text-xs font-medium text-slate-500 truncate">712 N Wooddale Rd • East Knoxville</div>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
         <a href="#services" class="hover:text-brand transition">Services</a>
+        <a href="#process" class="hover:text-brand transition">How It Works</a>
         <a href="#reviews" class="hover:text-brand transition">Reviews</a>
-        <a href="#estimate" class="hover:text-brand transition">Request Callback</a>
+        <a href="#estimate" class="hover:text-brand transition">Free Quote</a>
       </nav>
 
-      <a href="tel:+18652567459" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white font-bold text-sm px-4 py-2.5 rounded-lg shadow-sm transition shrink-0">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <a href="tel:+18652567459" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-sm transition shrink-0">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <span>(865) 256-7459</span>
       </a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="bg-gradient-to-b from-white via-red-50/40 to-slate-50 border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 bg-brand-light border border-brand-border text-brand font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-full mb-6">
-          <span class="text-amber-500">★★★★★</span>
-          <span>4.9★ on Google (57 Reviews)</span>
+  <!-- High-Contrast Split Hero -->
+  <section class="hero-surface text-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-20 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Hero Copy -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/15 text-white font-semibold text-xs sm:text-sm px-3.5 py-1.5 rounded-full mb-6">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+            <span class="text-amber-400 tracking-tight">★★★★★</span>
+            <span>4.9★ on Google (57 Reviews)</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-[1.09] mb-5">
+            Honest, Independent Auto Repair in East Knoxville
+          </h1>
+
+          <p class="text-base sm:text-lg font-medium text-slate-300 mb-6 leading-relaxed max-w-2xl">
+            Honest, Independent Auto Repair in East Knoxville • Cash &amp; Check Accepted
+          </p>
+
+          <div class="flex flex-wrap gap-2.5 mb-7"><span class="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-slate-200 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium"><svg class="w-4 h-4 text-brand-bright shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>712 N Wooddale Rd, Knoxville, TN 37924 (off Rutledge Pike / Asheville Hwy)</span></span><span class="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-slate-200 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium"><svg class="w-4 h-4 text-brand-bright shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Mon–Fri 9:00 AM – 5:00 PM (Closed Sat–Sun)</span></span></div>
+
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="tel:+18652567459" class="inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-dark text-white font-bold text-base px-6 py-4 rounded-xl shadow-lg transition">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Call (865) 256-7459</span>
+            </a>
+            <a href="#estimate" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-bold text-base px-6 py-4 rounded-xl shadow-lg transition">
+              <span>Request a Callback</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
 
-        <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-[1.12] mb-5">
-          Honest, Independent Auto Repair in East Knoxville
-        </h1>
-
-        <p class="text-base sm:text-lg font-medium text-slate-600 mb-6 leading-relaxed">
-          Honest, Independent Auto Repair in East Knoxville &bull; Cash &amp; Check Accepted
-        </p>
-
-        <div class="flex flex-wrap gap-3 text-xs sm:text-sm text-slate-700 font-medium mb-8">
-          <span class="inline-flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-lg shadow-xs">
-            <svg class="w-4 h-4 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            712 N Wooddale Rd, Knoxville, TN 37924 (off Rutledge Pike / Asheville Hwy)
-          </span>
-          <span class="inline-flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-lg shadow-xs">
-            <svg class="w-4 h-4 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM (Closed Sat&ndash;Sun)
-          </span>
+        <!-- Hero Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-slate-900">
+            <img src="hero.jpg" alt="Independent mechanic inspecting an SUV engine bay inside a clean East Knoxville auto repair shop" width="1200" height="805" class="w-full aspect-[3/2] object-cover block">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 inset-x-3.5 flex items-end justify-between gap-3">
+              <div class="bg-slate-950/75 backdrop-blur-md border border-white/15 rounded-xl px-3.5 py-2.5">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-brand-bright">Knoxville, TN</div>
+                <div class="text-xs sm:text-sm font-semibold text-white leading-snug">Independent East Knox Shop • Off Rutledge Pike</div>
+              </div>
+              <div class="hidden sm:flex items-center gap-2 bg-white text-slate-900 rounded-xl px-3.5 py-2 shadow-lg shrink-0">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+                <div>
+                  <div class="font-display font-extrabold text-sm leading-none">4.9★</div>
+                  <div class="text-[10px] font-semibold text-slate-500 mt-0.5">57 Google Reviews</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="flex flex-col sm:flex-row gap-3.5">
-          <a href="tel:+18652567459" class="inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-dark text-white font-bold text-base px-6 py-3.5 rounded-xl shadow-md transition">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call (865) 256-7459
+  <!-- Overlapping Trust Bar -->
+  <section class="relative z-20 -mt-10 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto bg-white rounded-2xl border border-slate-200/90 shadow-xl shadow-slate-900/5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-100">
+        
+          <div class="flex items-start gap-3 p-4 sm:p-5">
+            <span class="w-8 h-8 rounded-lg bg-brand-light text-brand border border-brand-border flex items-center justify-center shrink-0 mt-0.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div>
+              <div class="font-display font-extrabold text-sm sm:text-base text-slate-900 leading-tight">4.9★ Rated</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">57 Verified Google Reviews</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 sm:p-5">
+            <span class="w-8 h-8 rounded-lg bg-brand-light text-brand border border-brand-border flex items-center justify-center shrink-0 mt-0.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div>
+              <div class="font-display font-extrabold text-sm sm:text-base text-slate-900 leading-tight">Independent Shop</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">No Chain Upsells or Runaround</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 sm:p-5">
+            <span class="w-8 h-8 rounded-lg bg-brand-light text-brand border border-brand-border flex items-center justify-center shrink-0 mt-0.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div>
+              <div class="font-display font-extrabold text-sm sm:text-base text-slate-900 leading-tight">East Knoxville</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">Off Rutledge Pike / Asheville Hwy</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 sm:p-5">
+            <span class="w-8 h-8 rounded-lg bg-brand-light text-brand border border-brand-border flex items-center justify-center shrink-0 mt-0.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div>
+              <div class="font-display font-extrabold text-sm sm:text-base text-slate-900 leading-tight">Cash &amp; Check</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">Honest, Straightforward Pricing</div>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Service Cards -->
+  <section id="services" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand bg-brand-light border border-brand-border px-3 py-1 rounded-full mb-3">Independent Garage</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-3">Reliable Repairs Without Dealership Markup</h2>
+        <p class="text-slate-600 text-base leading-relaxed">Mr. Dave and the crew diagnose problems accurately, fix only what needs fixing, and get East Knoxville drivers and travelers back on the road quickly.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="group relative bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1 bg-brand opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6"/><path d="M12 15v6"/></svg>
+              </div>
+              <span class="font-display font-extrabold text-xs tracking-wider text-slate-300 group-hover:text-brand/50 transition-colors">01</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-2.5 leading-snug">Brake &amp; Suspension Repair</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Brake pads, rotors, calipers, brake light issues, shocks, struts, and steering work to keep your car safe and smooth on the road.</p>
+          </div>
+          <a href="#estimate" class="mt-5 pt-4 border-t border-slate-100 inline-flex items-center gap-1.5 text-xs font-bold text-brand group-hover:gap-2.5 transition-all">
+            <span>Request quote</span>
+            <span aria-hidden="true">&rarr;</span>
           </a>
-          <a href="#estimate" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-bold text-base px-6 py-3.5 rounded-xl border border-slate-300 shadow-sm transition">
-            Request a Callback
+        </div>
+        <div class="group relative bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1 bg-brand opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span class="font-display font-extrabold text-xs tracking-wider text-slate-300 group-hover:text-brand/50 transition-colors">02</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-2.5 leading-snug">Engine Diagnostics</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Pinpoint troubleshooting for check-engine lights, ignition coils, misfires, sensors, and sudden breakdowns—no guessing games.</p>
+          </div>
+          <a href="#estimate" class="mt-5 pt-4 border-t border-slate-100 inline-flex items-center gap-1.5 text-xs font-bold text-brand group-hover:gap-2.5 transition-all">
+            <span>Request quote</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="group relative bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1 bg-brand opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </div>
+              <span class="font-display font-extrabold text-xs tracking-wider text-slate-300 group-hover:text-brand/50 transition-colors">03</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-2.5 leading-snug">Routine Maintenance</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Oil changes, belts, hoses, fluid services, tune-ups, and pre-trip inspections to keep your daily driver dependable year-round.</p>
+          </div>
+          <a href="#estimate" class="mt-5 pt-4 border-t border-slate-100 inline-flex items-center gap-1.5 text-xs font-bold text-brand group-hover:gap-2.5 transition-all">
+            <span>Request quote</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="group relative bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1 bg-brand opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <span class="font-display font-extrabold text-xs tracking-wider text-slate-300 group-hover:text-brand/50 transition-colors">04</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-2.5 leading-snug">General Auto Repair</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Water pumps, timing chains, alternators, starters, cooling systems, and mechanical repairs for domestic and import vehicles.</p>
+          </div>
+          <a href="#estimate" class="mt-5 pt-4 border-t border-slate-100 inline-flex items-center gap-1.5 text-xs font-bold text-brand group-hover:gap-2.5 transition-all">
+            <span>Request quote</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -113,46 +261,30 @@
     </div>
   </section>
 
-  <!-- 4 Service Cards -->
-  <section id="services" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+  <!-- Simple 3-Step Process -->
+  <section id="process" class="py-16 sm:py-20 bg-white border-y border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="max-w-2xl mb-12">
-        <p class="text-xs font-bold uppercase tracking-wider text-brand mb-2">Shop Services</p>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight mb-3">Straightforward, Dependable Auto Repair</h2>
-        <p class="text-slate-600">No dealership upsells or runaround—just skilled diagnostics, fair repairs, and friendly East Knoxville mechanics who get you back on the road safely.</p>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand bg-brand-light border border-brand-border px-3 py-1 rounded-full mb-3">How It Works</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">Straightforward Service From First Call to Finish</h2>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-brand/40 hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6"/><path d="M12 15v6"/></svg>
-          </div>
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Brake &amp; Suspension Repair</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Brake pads, rotors, calipers, brake lights, shocks, struts, and steering repairs to keep your vehicle stopping smoothly and riding straight.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="relative flex flex-col items-start bg-slate-50 border border-slate-200/80 rounded-2xl p-6">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand text-white font-display font-extrabold text-sm shadow-sm mb-4">1</span>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Call or Leave Your Details</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Call (865) 256-7459 or drop your vehicle info below if we&#x27;re out in the bay under a hood.</p>
         </div>
-
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-brand/40 hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          </div>
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Engine Diagnostics</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Accurate check-engine light testing, ignition coils, sensors, misfires, and electrical troubleshooting to fix the real root cause the first time.</p>
+        <div class="relative flex flex-col items-start bg-slate-50 border border-slate-200/80 rounded-2xl p-6">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand text-white font-display font-extrabold text-sm shadow-sm mb-4">2</span>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Honest Diagnosis &amp; Estimate</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">We inspect the issue, explain what&#x27;s actually needed in plain English, and quote fairly.</p>
         </div>
-
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-brand/40 hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-          </div>
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Routine Maintenance</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Oil changes, belts, hoses, filters, tune-ups, and preventive inspections that keep daily drivers reliable mile after mile.</p>
-        </div>
-
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-brand/40 hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-xl bg-brand-light text-brand border border-brand-border flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-          </div>
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">General Auto Repair</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Water pumps, timing chains, alternators, starters, cooling systems, and unexpected roadside breakdown repairs for domestic and import cars.</p>
+        <div class="relative flex flex-col items-start bg-slate-50 border border-slate-200/80 rounded-2xl p-6">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand text-white font-display font-extrabold text-sm shadow-sm mb-4">3</span>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Fixed Right &amp; Back on the Road</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Prompt turnaround and dependable workmanship trusted by locals and I-40 travelers alike.</p>
         </div>
       </div>
     </div>
@@ -163,171 +295,232 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
         <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-brand mb-2">Google Reviews</p>
-          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">Drivers Who Trust Johnson's Auto</h2>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand bg-brand-light border border-brand-border px-3 py-1 rounded-full mb-3">Google Reviews</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">Drivers Who Trust Johnson&#x27;s Auto Service</h2>
         </div>
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-bold text-slate-800 shadow-sm self-start sm:self-auto">
-          <span class="text-amber-500">★★★★★</span>
+        <div class="inline-flex items-center gap-2.5 bg-white border border-slate-200 px-4 py-2.5 rounded-full text-sm font-bold text-slate-800 shadow-sm self-start sm:self-auto">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+          <span class="text-amber-400">★★★★★</span>
           <span>4.9★ on Google (57 Reviews)</span>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        
+        <article class="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="text-amber-500 text-base tracking-wide mb-3" aria-label="5 out of 5 stars">★★★★★</div>
-            <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
-              &ldquo;Awesome folks!  My wife broke down in Knoxville while traveling home to Kentucky.  A friend of mine recommended Johnson's Auto Services.  I called and David came to the rescue. 30 minutes and she was on the road again!!  Thanks.&rdquo;
-            </p>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-50 border border-slate-200 px-2.5 py-1 rounded-full">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+                <span>Google</span>
+              </span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-[15px] leading-relaxed mb-6">&ldquo;Awesome folks!  My wife broke down in Knoxville while traveling home to Kentucky.  A friend of mine recommended Johnson&#x27;s Auto Services.  I called and David came to the rescue. 30 minutes and she was on the road again!!  Thanks.&rdquo;</p>
           </div>
-          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span class="font-display font-bold text-slate-900">Greg Mitchell</span>
-            <span class="text-xs font-semibold text-slate-500">Google Review</span>
+          <div class="pt-4 border-t border-slate-100 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-brand-light text-brand border border-brand-border font-display font-extrabold text-xs flex items-center justify-center shrink-0">GM</span>
+            <div>
+              <div class="font-display font-bold text-sm text-slate-900 leading-tight">Greg Mitchell</div>
+              <div class="text-xs text-slate-500 font-medium">Verified 5-Star Review</div>
+            </div>
           </div>
         </article>
-
-        <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <article class="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="text-amber-500 text-base tracking-wide mb-3" aria-label="5 out of 5 stars">★★★★★</div>
-            <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
-              &ldquo;I want to thank Mr. Dave and his crew for doing such a great job on my 2012 Chevy Equinox. your work is excellent. I would recommend anybody to your shop.  thanks for replacing my water pump and timing chain.&rdquo;
-            </p>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-50 border border-slate-200 px-2.5 py-1 rounded-full">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+                <span>Google</span>
+              </span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-[15px] leading-relaxed mb-6">&ldquo;I want to thank Mr. Dave and his crew for doing such a great job on my 2012 Chevy Equinox. your work is excellent. I would recommend anybody to your shop.  thanks for replacing my water pump and timing chain.&rdquo;</p>
           </div>
-          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span class="font-display font-bold text-slate-900">Robin Heard</span>
-            <span class="text-xs font-semibold text-slate-500">Google Review</span>
+          <div class="pt-4 border-t border-slate-100 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-brand-light text-brand border border-brand-border font-display font-extrabold text-xs flex items-center justify-center shrink-0">RH</span>
+            <div>
+              <div class="font-display font-bold text-sm text-slate-900 leading-tight">Robin Heard</div>
+              <div class="text-xs text-slate-500 font-medium">Verified 5-Star Review</div>
+            </div>
           </div>
         </article>
-
-        <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <article class="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="text-amber-500 text-base tracking-wide mb-3" aria-label="5 out of 5 stars">★★★★★</div>
-            <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
-              &ldquo;I was about to go on vacation and discovered that my brake lights were staying on. They told me they could look at it right away which I was very grateful for. As soon as I arrived it was worked on and I was out the door in no time. I can’t thank them enough for taking such prompt care of me. I highly recommend them for all your repair needs!&rdquo;
-            </p>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 bg-slate-50 border border-slate-200 px-2.5 py-1 rounded-full">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.22 7.22 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+                <span>Google</span>
+              </span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-[15px] leading-relaxed mb-6">&ldquo;I was about to go on vacation and discovered that my brake lights were staying on. They told me they could look at it right away which I was very grateful for. As soon as I arrived it was worked on and I was out the door in no time. I can’t thank them enough for taking such prompt care of me. I highly recommend them for all your repair needs!&rdquo;</p>
           </div>
-          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span class="font-display font-bold text-slate-900">Kelly</span>
-            <span class="text-xs font-semibold text-slate-500">Google Review</span>
+          <div class="pt-4 border-t border-slate-100 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-brand-light text-brand border border-brand-border font-display font-extrabold text-xs flex items-center justify-center shrink-0">KE</span>
+            <div>
+              <div class="font-display font-bold text-sm text-slate-900 leading-tight">Kelly</div>
+              <div class="text-xs text-slate-500 font-medium">Verified 5-Star Review</div>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Estimate / Callback Form -->
+  <!-- Split Estimate / Callback Section -->
   <section id="estimate" class="py-16 sm:py-20 bg-white">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6">
-      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
-        <div class="mb-6">
-          <p class="text-xs font-bold uppercase tracking-wider text-brand mb-2">Shop Callback</p>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2">Request a Repair Quote or Callback</h2>
-          <p class="text-slate-600 text-sm sm:text-base">
-            Call the shop directly at
-            <a href="tel:+18652567459" class="font-bold text-brand hover:underline">(865) 256-7459</a>
-            (Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM) or leave your details below.
-          </p>
-        </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Info Card -->
+        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-7 sm:p-9 shadow-xl flex flex-col justify-between relative overflow-hidden">
+          <div class="relative z-10">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-bright mb-2">Shop Callback Form</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight mb-3">East Knoxville Shop Info</h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-7">Conveniently located just off Rutledge Pike and Asheville Highway. Stop by or call ahead so we can get your vehicle checked out promptly.</p>
 
-        <!-- Highlight Box Above Form -->
-        <div class="bg-brand-light border border-brand-border rounded-xl p-4 sm:p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <p class="text-sm font-semibold text-slate-800 leading-relaxed">
-            In the shop under a hood? Leave your name, vehicle, and number below and we'll call you back.
-          </p>
-          <span class="inline-flex items-center gap-1.5 bg-white border border-brand-border text-brand font-bold text-xs px-3 py-1.5 rounded-full shrink-0 self-start sm:self-center">
-            Note: Cash &amp; Check Accepted.
-          </span>
-        </div>
+            <a href="tel:+18652567459" class="flex items-center gap-3.5 bg-brand hover:bg-brand-dark text-white rounded-xl p-4 shadow-lg transition mb-7">
+              <span class="w-11 h-11 rounded-lg bg-white/15 flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-white/80">Tap to Call Now</div>
+                <div class="font-display font-extrabold text-xl tracking-tight">(865) 256-7459</div>
+              </div>
+            </a>
 
-        <form action="https://formspree.io/f/xyezzoga" method="POST" class="space-y-5">
-          <input type="hidden" name="_subject" value="Preview Inquiry: Johnson's Auto Service">
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label for="name" class="block text-sm font-semibold text-slate-800 mb-1.5">Your Name *</label>
-              <input id="name" name="name" type="text" required placeholder="Your full name" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
+            <div class="space-y-3.5">
+              
+            <div class="border-t border-white/10 pt-3.5">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Address</div>
+              <div class="text-sm font-medium text-white mt-0.5 leading-snug">712 N Wooddale Rd, Knoxville, TN 37924 (off Rutledge Pike / Asheville Hwy)</div>
             </div>
-            <div>
-              <label for="phone" class="block text-sm font-semibold text-slate-800 mb-1.5">Phone Number *</label>
-              <input id="phone" name="phone" type="tel" required placeholder="(865) 555-0199" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
+            <div class="border-t border-white/10 pt-3.5">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Hours</div>
+              <div class="text-sm font-medium text-white mt-0.5 leading-snug">Mon–Fri 9:00 AM – 5:00 PM (Closed Sat–Sun)</div>
+            </div>
+            <div class="border-t border-white/10 pt-3.5">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Payment</div>
+              <div class="text-sm font-medium text-white mt-0.5 leading-snug">Note: Cash &amp; Check Accepted.</div>
+            </div>
             </div>
           </div>
 
+          <div class="relative z-10 mt-8 pt-6 border-t border-white/10">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">Knoxville Areas Served</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">East Knoxville</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Rutledge Pike</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Asheville Highway</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Mascot</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Strawberry Plains</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Carter</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Holston Hills</span><span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-medium text-slate-300">Corryton</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Formspree Card -->
+        <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-9 shadow-sm">
+          <div class="mb-6">
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 tracking-tight mb-1.5">Leave Your Vehicle Details for a Callback</h3>
+            <p class="text-slate-600 text-sm sm:text-base">Send your info below or call the shop Mon–Fri, 9:00 AM – 5:00 PM.</p>
+          </div>
+          
+            <div class="bg-brand-light border border-brand-border rounded-xl p-4 sm:p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p class="text-sm font-semibold text-slate-800 leading-relaxed">
+                In the shop under a hood? Leave your name, vehicle, and number below and we'll call you back.
+              </p>
+              <span class="inline-flex items-center gap-1.5 bg-white border border-brand-border text-brand font-bold text-xs px-3 py-1.5 rounded-full shrink-0 self-start sm:self-center shadow-sm">
+                Note: Cash &amp; Check Accepted.
+              </span>
+            </div>
+          <form action="https://formspree.io/f/xyezzoga" method="POST" class="space-y-5">
+            <input type="hidden" name="_subject" value="Preview Inquiry: Johnson&#x27;s Auto Service">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="name" class="block text-sm font-semibold text-slate-800 mb-1.5">Your Name *</label>
+                <input id="name" name="name" type="text" required placeholder="Your full name" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-slate-800 mb-1.5">Phone Number *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="(865) 555-0199" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+              </div>
+            </div>
+            
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label for="vehicle" class="block text-sm font-semibold text-slate-800 mb-1.5">Vehicle (Year / Make / Model) *</label>
-              <input id="vehicle" name="vehicle" type="text" required placeholder="e.g., 2016 Honda CR-V" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
+              <input id="vehicle" name="vehicle" type="text" required placeholder="e.g., 2016 Honda CR-V" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
             </div>
             <div>
               <label for="service" class="block text-sm font-semibold text-slate-800 mb-1.5">Service Needed</label>
-              <select id="service" name="service" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
-                <option value="Brake & Suspension Repair">Brake &amp; Suspension Repair</option>
+              <select id="service" name="service" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+                <option value="Brake &amp; Suspension Repair">Brake &amp; Suspension Repair</option>
                 <option value="Engine Diagnostics">Engine Diagnostics</option>
                 <option value="Routine Maintenance">Routine Maintenance</option>
                 <option value="General Auto Repair">General Auto Repair</option>
               </select>
             </div>
           </div>
+            <div>
+              <label for="details" class="block text-sm font-semibold text-slate-800 mb-1.5">Details *</label>
+              <textarea id="details" name="details" rows="4" required placeholder="Tell us what&#x27;s happening with your vehicle (warning lights, noises, leaks, or routine service needed)..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition"></textarea>
+            </div>
 
-          <div>
-            <label for="details" class="block text-sm font-semibold text-slate-800 mb-1.5">What's Going On With Your Vehicle? *</label>
-            <textarea id="details" name="details" rows="4" required placeholder="Describe any warning lights, noises, leaks, or maintenance needed..." class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none"></textarea>
-          </div>
-
-          <button type="submit" class="w-full bg-brand hover:bg-brand-dark text-white font-bold text-base py-3.5 px-6 rounded-xl shadow-md transition">
-            Request Shop Callback
-          </button>
-        </form>
+            <button type="submit" class="w-full bg-brand hover:bg-brand-dark text-white font-bold text-base py-4 px-6 rounded-xl shadow-md transition">
+              Request Shop Callback
+            </button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Knoxville Service Area Footer -->
-  <footer class="bg-slate-900 text-slate-300 py-12">
+  <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
         <div>
-          <h3 class="font-display font-bold text-white text-lg mb-2">Johnson's Auto Service</h3>
-          <p class="text-sm text-slate-400">712 N Wooddale Rd, Knoxville, TN 37924 (off Rutledge Pike / Asheville Hwy)</p>
-          <p class="text-sm text-slate-400 mt-1">Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM (Closed Sat&ndash;Sun)</p>
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="w-8 h-8 rounded-lg bg-brand text-white flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+            </span>
+            <h3 class="font-display font-bold text-white text-base">Johnson&#x27;s Auto Service</h3>
+          </div>
+          <p class="text-sm leading-relaxed">712 N Wooddale Rd, Knoxville, TN 37924 (off Rutledge Pike / Asheville Hwy) • Mon–Fri 9:00 AM – 5:00 PM (Closed Sat–Sun)</p>
           <p class="mt-3 text-sm">
-            <a href="tel:+18652567459" class="text-red-400 font-bold hover:underline">(865) 256-7459</a>
+            <a href="tel:+18652567459" class="text-brand-bright font-bold hover:underline">(865) 256-7459</a>
           </p>
         </div>
 
         <div>
-          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">East Knoxville Service Area</h4>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            East Knoxville, Rutledge Pike, Asheville Highway, Mascot, Strawberry Plains, Carter, Corryton, Holston Hills, and I-40 travelers passing through Knoxville.
+          <h4 class="font-display font-bold text-white text-xs uppercase tracking-wider mb-3">Knoxville Service Area</h4>
+          <p class="text-sm leading-relaxed">
+            East Knoxville, Rutledge Pike, Asheville Highway, Mascot, Strawberry Plains, Carter, Holston Hills, Corryton, and surrounding Knox County neighborhoods.
           </p>
         </div>
 
         <div>
-          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Shop Info</h4>
+          <h4 class="font-display font-bold text-white text-xs uppercase tracking-wider mb-3">Quick Links</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="#services" class="hover:text-white transition">Auto Repair Services</a></li>
+            <li><a href="#services" class="hover:text-white transition">Services</a></li>
+            <li><a href="#process" class="hover:text-white transition">How It Works</a></li>
             <li><a href="#reviews" class="hover:text-white transition">Google Reviews (4.9★)</a></li>
-            <li class="text-slate-400">Payment: Cash &amp; Check Accepted</li>
+            <li><a href="#estimate" class="hover:text-white transition">Request a Callback</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-        <span>&copy; 2026 Johnson's Auto Service. East Knoxville, TN.</span>
-        <span>Concept by <a href="https://865dev.com" target="_blank" rel="noopener" class="text-red-400 hover:underline font-semibold">865Dev</a> &bull; (865) 245-0363</span>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <span>&copy; 2026 Johnson&#x27;s Auto Service. East Knoxville, TN.</span>
+        <span>Private concept built by <a href="https://865dev.com" target="_blank" rel="noopener" class="text-brand-bright hover:underline font-semibold">865Dev</a> &bull; (865) 245-0363</span>
       </div>
     </div>
   </footer>
 
   <!-- Sticky Bottom Mobile Bar -->
-  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-t border-slate-200 px-3 py-2.5 shadow-[0_-4px_16px_rgba(15,23,42,0.1)]">
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-6px_20px_rgba(15,23,42,0.12)]">
     <div class="grid grid-cols-2 gap-2.5">
-      <a href="tel:+18652567459" class="inline-flex items-center justify-center gap-2 bg-brand text-white font-bold text-sm py-3 rounded-lg shadow-sm">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Tap to Call
+      <a href="tel:+18652567459" class="inline-flex items-center justify-center gap-2 bg-brand text-white font-bold text-sm py-3 rounded-xl shadow-sm">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>Tap to Call</span>
       </a>
-      <a href="#estimate" class="inline-flex items-center justify-center bg-slate-900 text-white font-bold text-sm py-3 rounded-lg shadow-sm">
+      <a href="#estimate" class="inline-flex items-center justify-center bg-slate-900 text-white font-bold text-sm py-3 rounded-xl shadow-sm">
         Free Quote
       </a>
     </div>
