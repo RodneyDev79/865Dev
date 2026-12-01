@@ -568,6 +568,330 @@ button, input, select, textarea {
   color: var(--orange-500);
 }
 
+/* Featured Local Work Portfolio Section */
+.featured-work-section {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--slate-50) 100%);
+  border-bottom: 1px solid var(--slate-200);
+  position: relative;
+}
+
+.featured-project-card {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  background: #FFFFFF;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featured-project-card:hover {
+  border-color: rgba(255, 87, 34, 0.3);
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.14);
+}
+
+.portfolio-mockup-stage {
+  background: radial-gradient(circle at 20% 20%, rgba(255, 87, 34, 0.08) 0%, transparent 55%),
+              radial-gradient(circle at 85% 85%, rgba(2, 132, 199, 0.08) 0%, transparent 55%),
+              var(--slate-100);
+  border-right: 1px solid var(--slate-200);
+  padding: 2.75rem 2.25rem 3.25rem 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-devices {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  padding-bottom: 1.5rem;
+}
+
+.mockup-desktop {
+  width: 89%;
+  margin: 0;
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.16);
+  overflow: hidden;
+}
+
+.mockup-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  background: var(--slate-100);
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.mockup-browser-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.mockup-browser-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: block;
+}
+
+.mockup-browser-dots span:nth-child(1) {
+  background: #F87171;
+}
+
+.mockup-browser-dots span:nth-child(2) {
+  background: #FBBF24;
+}
+
+.mockup-browser-dots span:nth-child(3) {
+  background: #34D399;
+}
+
+.mockup-browser-url {
+  flex: 1;
+  max-width: 240px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1px solid var(--slate-200);
+  border-radius: 6px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--slate-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mockup-browser-url svg {
+  color: var(--green-500);
+  flex-shrink: 0;
+}
+
+.mockup-desktop-screen {
+  aspect-ratio: 16 / 10;
+  background: var(--slate-50);
+  overflow: hidden;
+}
+
+.mockup-desktop-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.4s ease;
+}
+
+.featured-project-card:hover .mockup-desktop-screen img {
+  transform: scale(1.02);
+}
+
+.mockup-mobile {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 29%;
+  min-width: 120px;
+  max-width: 170px;
+  margin: 0;
+  background: var(--slate-900);
+  padding: 6px;
+  border-radius: 22px;
+  box-shadow: 0 22px 44px rgba(15, 23, 42, 0.28),
+              inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.mockup-mobile-notch {
+  width: 34%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: var(--radius-full);
+  margin: 2px auto 5px auto;
+}
+
+.mockup-mobile-screen {
+  aspect-ratio: 9 / 19.5;
+  background: var(--slate-50);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.mockup-mobile-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.portfolio-content {
+  padding: 3rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.portfolio-tag {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  white-space: normal;
+  max-width: 100%;
+}
+
+.portfolio-client-name {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.3vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--slate-900);
+}
+
+.portfolio-summary {
+  color: var(--slate-600);
+  font-size: 1.03rem;
+  line-height: 1.65;
+}
+
+.portfolio-highlights {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  width: 100%;
+  padding-top: 1.25rem;
+  margin-top: 0.25rem;
+  border-top: 1px solid var(--slate-200);
+}
+
+.portfolio-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--slate-800);
+  line-height: 1.5;
+}
+
+.portfolio-highlights li svg {
+  color: var(--green-500);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.portfolio-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  margin-top: 0.75rem;
+  width: 100%;
+}
+
+.portfolio-secondary-link {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--slate-600);
+  transition: color 0.2s ease;
+}
+
+.portfolio-secondary-link:hover {
+  color: var(--orange-500);
+}
+
+@media (max-width: 992px) {
+  .featured-project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-mockup-stage {
+    border-right: none;
+    border-bottom: 1px solid var(--slate-200);
+    padding: 2.25rem 1.75rem 2.5rem 1.75rem;
+  }
+
+  .portfolio-content {
+    padding: 2.25rem 1.75rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .portfolio-mockup-stage {
+    padding: 1.5rem 1rem 1.75rem 1rem;
+  }
+
+  .portfolio-devices {
+    padding-bottom: 1rem;
+  }
+
+  .mockup-desktop {
+    width: 88%;
+    border-radius: 10px;
+  }
+
+  .mockup-browser-bar {
+    padding: 0.4rem 0.65rem;
+    gap: 0.5rem;
+  }
+
+  .mockup-browser-dots span {
+    width: 7px;
+    height: 7px;
+  }
+
+  .mockup-browser-url {
+    font-size: 0.65rem;
+    padding: 0.15rem 0.5rem;
+  }
+
+  .mockup-mobile {
+    width: 30%;
+    min-width: 92px;
+    padding: 4px;
+    border-radius: 16px;
+  }
+
+  .mockup-mobile-notch {
+    height: 3px;
+    margin: 1px auto 4px auto;
+  }
+
+  .mockup-mobile-screen {
+    border-radius: 12px;
+  }
+
+  .portfolio-content {
+    padding: 1.75rem 1.25rem;
+    gap: 1rem;
+  }
+
+  .portfolio-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .portfolio-actions .btn {
+    width: 100%;
+  }
+
+  .portfolio-secondary-link {
+    text-align: center;
+  }
+}
+
 /* Value Proposition Section */
 .value-props-section {
   background-color: #FFFFFF;
