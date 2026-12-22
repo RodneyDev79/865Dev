@@ -72,3 +72,15 @@
 
 # 5. Disable Directory Browsing
 Options -Indexes
+
+# 6. Search Engine Indexing Hygiene (X-Robots-Tag Defense-in-Depth)
+<IfModule mod_setenvif.c>
+  <IfModule mod_headers.c>
+    SetEnvIfNoCase Request_URI "^/demos/" ROBOTS_NOINDEX_FOLLOW=1
+    SetEnvIfNoCase Request_URI "^/(preview|prospects)(/|$)" ROBOTS_NOINDEX_NOFOLLOW=1
+    SetEnvIfNoCase Request_URI "^/demos/dealership\.html$" ROBOTS_NOINDEX_NOFOLLOW=1
+
+    Header set X-Robots-Tag "noindex, follow" env=ROBOTS_NOINDEX_FOLLOW
+    Header set X-Robots-Tag "noindex, nofollow" env=ROBOTS_NOINDEX_NOFOLLOW
+  </IfModule>
+</IfModule>

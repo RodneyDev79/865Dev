@@ -3,6 +3,8 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/zonedtra/865dev.com/
     - /bin/cp -f index.html $DEPLOYPATH
+    - /bin/cp -f privacy.html $DEPLOYPATH
+    - /bin/cp -f terms.html $DEPLOYPATH
     - /bin/cp -f styles.css $DEPLOYPATH
     - /bin/cp -f script.js $DEPLOYPATH
     - /bin/cp -f .htaccess $DEPLOYPATH
@@ -12,5 +14,4 @@ deployment:
     - /bin/cp -Rf api $DEPLOYPATH
     - /bin/cp -Rf assets $DEPLOYPATH
     - /bin/cp -Rf demos $DEPLOYPATH
-    - /bin/cp -Rf prospects $DEPLOYPATH
     - /bin/cp -Rf preview $DEPLOYPATH

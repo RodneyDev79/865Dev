@@ -19,13 +19,13 @@ function initNavbarScroll() {
   });
 }
 
-// Counter animation for 100/100 PageSpeed metric
+// Counter animation for 95+ Target PageSpeed metric
 function initSpeedCounterAnimation() {
   const counterEl = document.getElementById('speedCounter');
   if (!counterEl) return;
 
   let hasAnimated = false;
-  const target = 100;
+  const target = 95;
   
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {

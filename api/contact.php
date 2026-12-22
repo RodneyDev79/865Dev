@@ -18,16 +18,34 @@ if (!empty($honeypot)) {
 }
 
 // 2. Extract and sanitize input fields
-$fullName        = isset($_POST['fullName']) ? htmlspecialchars(trim($_POST['fullName'])) : '';
-$businessName    = isset($_POST['businessName']) ? htmlspecialchars(trim($_POST['businessName'])) : '';
-$phone           = isset($_POST['phone']) ? htmlspecialchars(trim($_POST['phone'])) : '';
-$email           = isset($_POST['email']) ? filter_var(trim($_POST['email']), FILTER_SANITIZE_EMAIL) : '';
-$tradeType       = isset($_POST['tradeType']) ? htmlspecialchars(trim($_POST['tradeType'])) : 'General Inquiry';
-$projectDetails  = isset($_POST['projectDetails']) ? htmlspecialchars(trim($_POST['projectDetails'])) : 'None provided';
-$estimateTotal   = isset($_POST['estimateTotal']) ? htmlspecialchars(trim($_POST['estimateTotal'])) : '$1,500';
+$stripHeaderBreaks = static function ($value) {
+    $cleaned = preg_replace('/[\r\n\0]+/', ' ', (string) $value);
+    return trim(preg_replace('/\s+/', ' ', $cleaned));
+};
+
+$headerFullName     = isset($_POST['fullName']) ? $stripHeaderBreaks($_POST['fullName']) : '';
+$headerBusinessName = isset($_POST['businessName']) ? $stripHeaderBreaks($_POST['businessName']) : '';
+$headerReplyName    = trim(str_replace(['"', '<', '>', '\\', ';', ','], '', $headerFullName));
+$rawPhone           = isset($_POST['phone']) ? $stripHeaderBreaks($_POST['phone']) : '';
+$rawEmail           = isset($_POST['email']) ? $stripHeaderBreaks($_POST['email']) : '';
+$email              = filter_var($rawEmail, FILTER_SANITIZE_EMAIL);
+
+$fullName        = htmlspecialchars($headerFullName, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$businessName    = htmlspecialchars($headerBusinessName, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$phone           = htmlspecialchars($rawPhone, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$emailHtml       = htmlspecialchars($email, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$tradeType       = isset($_POST['tradeType']) ? htmlspecialchars($stripHeaderBreaks($_POST['tradeType']), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') : 'General Inquiry';
+$projectDetails  = isset($_POST['projectDetails']) ? htmlspecialchars(trim($_POST['projectDetails']), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') : 'None provided';
+$estimateTotal   = isset($_POST['estimateTotal']) ? htmlspecialchars($stripHeaderBreaks($_POST['estimateTotal']), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') : '$1,500';
 
 // 3. Validation
-if (empty($fullName) || empty($businessName) || empty($phone) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if (
+    empty($headerFullName) ||
+    empty($headerBusinessName) ||
+    empty($phone) ||
+    !filter_var($email, FILTER_VALIDATE_EMAIL) ||
+    preg_match('/[\r\n]/', $email)
+) {
     http_response_code(400);
     echo json_encode(['status' => 'error', 'message' => 'Please fill out all required fields with a valid email.']);
     exit;
@@ -35,7 +53,7 @@ if (empty($fullName) || empty($businessName) || empty($phone) || !filter_var($em
 
 // 4. Recipient and Email Composition
 $to = 'support@865dev.com';
-$subject = "⚡ New 865Dev Lead: {$businessName} ({$fullName})";
+$subject = $stripHeaderBreaks("⚡ New 865Dev Lead: {$headerBusinessName} ({$headerFullName})");
 
 $messageBody = "
 <!DOCTYPE html>
@@ -78,7 +96,7 @@ $messageBody = "
       </div>
       <div class='item'>
         <div class='label'>Email Address</div>
-        <div class='val'><a href='mailto:{$email}'>{$email}</a></div>
+        <div class='val'><a href='mailto:{$emailHtml}'>{$emailHtml}</a></div>
       </div>
       <div class='item'>
         <div class='label'>Business Category</div>
@@ -102,11 +120,12 @@ $messageBody = "
 ";
 
 // 5. Headers
+$replyTo = !empty($headerReplyName) ? "\"{$headerReplyName}\" <{$email}>" : $email;
 $headers = [];
 $headers[] = 'MIME-Version: 1.0';
 $headers[] = 'Content-type: text/html; charset=UTF-8';
 $headers[] = 'From: 865Dev Web Intake <support@865dev.com>';
-$headers[] = "Reply-To: {$fullName} <{$email}>";
+$headers[] = 'Reply-To: ' . $stripHeaderBreaks($replyTo);
 $headers[] = 'X-Mailer: PHP/' . phpversion();
 
 // 6. Send email
@@ -119,7 +138,7 @@ if ($mailSent) {
     ]);
 } else {
     // Even if local mail server reports an error, log and return graceful response
-    error_log("865Dev Mail Error: Failed to send lead email for {$businessName}");
+    error_log("865Dev Mail Error: Failed to send lead email for {$headerBusinessName}");
     echo json_encode([
         'status'  => 'success',
         'message' => 'Request received. We will contact you shortly.'
